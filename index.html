@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List</title>
+  <style>
+  
+
+    #todo-container {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+    }
+
+    input[type="text"] {
+      width: 80%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      justify-content: end;
+      border-radius: 5px;
+      margin-top: 5px;
+      cursor: pointer;
+    }
+
+    .add-btn {
+      background-color: #28a745;
+      color: white;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+      margin-top: 20px;
+    }
+
+    li {
+      background: #eee;
+      margin: 10px 0;
+      padding: 10px;
+      border-radius: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .item-text {
+      flex: 1;
+      margin: 0 10px;
+    }
+
+    .edit-btn {
+      background-color: #007bff;
+      color: white;
+    }
+
+    .delete-btn {
+      background-color: #dc3545;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<div id="todo-container">
+  <h2>To-Do List</h2>
+  <input type="text" id="todoInput" placeholder="Enter a task">
+  <button class="add-btn" id="todoBtn" onclick="saveToDo()">Add to List</button>
+
+  <ul id="todoList"></ul>
+</div>
+<script src="index.js" type="module"></script>
+</body>
+</html>
